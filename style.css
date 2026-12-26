@@ -1,0 +1,25 @@
+/* 無駄遣い防止コイン — アプリと同じ、黒と金。 */
+:root { --bg:#0a0a08; --card:#191814; --ink:#faf6ec; --muted:#b5ae9f; --line:#35322a; --mint:#f2c14b; --amber:#f2c14b; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--bg); font-family:-apple-system,"Hiragino Sans",sans-serif; line-height:1.9; }
+header { background:radial-gradient(circle at 50% 40%,#3a2a0c,#0a0a08 70%); text-align:center; padding:32px 16px 22px; }
+.brand { display:inline-flex; align-items:center; gap:12px; color:var(--ink); text-decoration:none; }
+.brand img { width:56px; height:56px; border-radius:13px; box-shadow:0 2px 8px rgba(0,0,0,.35); }
+.brand .name { font-size:24px; font-weight:800; }
+.tagline { margin:8px 0 14px; color:var(--muted); font-size:14px; }
+.tabs { display:flex; justify-content:center; flex-wrap:wrap; gap:6px; }
+.tabs a { color:var(--ink); text-decoration:none; padding:4px 14px; border-radius:999px; font-size:14px; border:1px solid rgba(255,255,255,.4); }
+.tabs a[aria-current] { background:var(--mint); color:var(--bg); border-color:var(--mint); font-weight:700; }
+main { max-width:760px; margin:0 auto; padding:24px 16px 40px; }
+h1 { font-size:24px; margin:8px 0 8px; }
+.lead { color:var(--muted); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:6px 20px 12px; margin:16px 0; }
+.card h2 { font-size:17px; color:var(--mint); border-bottom:2px solid var(--line); padding-bottom:4px; }
+.features { padding-left:1.2em; }
+.warn { border-color:var(--amber); }
+.warn h2 { color:var(--amber); }
+dt { font-weight:700; margin-top:12px; }
+dd { margin:2px 0 8px; color:var(--muted); }
+a { color:var(--mint); }
+.mail { display:inline-block; margin:4px 0; padding:6px 18px; border-radius:999px; background:var(--mint); color:var(--bg); font-weight:700; text-decoration:none; }
+footer { text-align:center; color:var(--muted); font-size:13px; padding:20px 0 32px; }
